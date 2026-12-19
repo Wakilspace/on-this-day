@@ -1,0 +1,9 @@
+node_modules
+.next
+.vercel
+# Secrets: never commit real keys
+.env
+.env*.local
+.env*
+# ...but do commit the empty template
+!.env.example

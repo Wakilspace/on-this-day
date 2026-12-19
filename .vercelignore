@@ -1,0 +1,5 @@
+# Never upload local secrets or build output; Vercel builds from source and reads keys from its own env settings.
+.env
+.env*.local
+node_modules
+.next
